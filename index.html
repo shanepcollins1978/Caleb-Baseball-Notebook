@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#12355b" />
+  <title>Caleb's Baseball Notebook</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <p class="eyebrow">Baseball Training Notes</p>
+      <h1>Caleb's Baseball Notebook</h1>
+      <p class="subhead">A simple place to track hitting, contact, swing cues, pitching notes, videos, and practice reminders.</p>
+    </header>
+
+    <section class="panel focus-panel">
+      <h2>Today's One Thing</h2>
+      <p class="hint">Pick one focus for today. Keep it simple.</p>
+
+      <div class="focus-grid">
+        <button type="button" onclick="setFocus('Ball: Watch the ball')">Ball</button>
+        <button type="button" onclick="setFocus('Hip: Start swing with back hip')">Hip</button>
+        <button type="button" onclick="setFocus('Extend: Hand extension')">Extend</button>
+      </div>
+
+      <textarea id="todayFocus" placeholder="Write Caleb's main focus for today..."></textarea>
+    </section>
+
+    <section class="panel">
+      <h2>Quick Search</h2>
+      <input id="searchInput" type="search" placeholder="Search swing, hip, pitching, contact, tee work..." oninput="filterSections()" />
+    </section>
+
+    <section id="sections"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

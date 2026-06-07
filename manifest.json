@@ -1,0 +1,15 @@
+{
+  "name": "Caleb's Baseball Notebook",
+  "short_name": "Baseball",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f1e8",
+  "theme_color": "#12355b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
